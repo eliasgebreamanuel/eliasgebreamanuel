@@ -2,10 +2,15 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0b3d91&height=220&section=header&text=Elias%20G/Amanuel&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ERP%20Systems&descAlignY=58&descSize=18)
 
+<img src="assets/profile.png" width="150" style="border-radius:50%;" alt="Elias G/Amanuel" />
+
 <a href="https://elias-portfolioblack.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="mailto:eliasgebreamanuelhailu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="tel:+251953430984"><img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Addis%20Ababa%2C%20Ethiopia-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<br/>
+<img src="https://img.shields.io/badge/Based%20in%20Addis%20Ababa%2C%20Ethiopia-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Remote%20-%20Vancouver%2C%20Canada-FF0000?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Remote%20-%20United%20States-3C3B6E?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 </div>
 
@@ -19,7 +24,7 @@ I'm a Full Stack Developer with a background in Electrical & Computer Engineerin
 
 - 🔭 Currently building a national ERP system (HR, payroll, recruitment, sales, inventory) at the **Ethiopian Red Cross Society**
 - 🧠 Into applied **Machine Learning / Deep Learning / Computer Vision**
-- 🌍 Based in Addis Ababa, Ethiopia — previously worked with teams in Rome, Italy
+- 🌍 Based in Addis Ababa, Ethiopia — also worked remotely with teams in **Vancouver, Canada** and the **United States**, and on-site with a team in Rome, Italy
 - 💬 Ask me about **Frappe/ERPNext, Odoo, Flutter, React, Django/FastAPI**
 
 <br/>
